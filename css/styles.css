@@ -136,19 +136,27 @@ noscript style{display:none}
   border:1px solid var(--edge);
   border-radius:6px;
   background:var(--bar);
-  transition:border-color .2s,background .2s,box-shadow .2s;
+  transition:transform .22s ease,border-color .22s,background .22s,box-shadow .22s;
 }
 .contact-email{border-color:var(--acc);--contact-tint:#ea4335;--contact-highlight:#ff9b91}
 .contact-linkedin{--contact-tint:#0a66c2;--contact-highlight:#70bcff}
 .contact-instagram{--contact-tint:#e1306c;--contact-highlight:#ffad65}
 .contact-card:is(:hover,:focus-visible){
+  transform:translateY(-5px);
   border-color:var(--contact-highlight);
-  background:linear-gradient(135deg,
-    color-mix(in srgb,var(--contact-highlight) 24%,var(--bar)),
-    color-mix(in srgb,var(--contact-tint) 40%,var(--win)));
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 0 1rem color-mix(in srgb,var(--contact-tint) 24%,transparent);
+  background:
+    linear-gradient(145deg,rgba(255,255,255,.21),transparent 52%),
+    linear-gradient(130deg,
+      color-mix(in srgb,var(--contact-highlight) 28%,transparent),
+      color-mix(in srgb,var(--contact-tint) 52%,var(--win)));
+  backdrop-filter:blur(10px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.36),0 12px 24px rgba(0,0,0,.34),
+    0 0 18px color-mix(in srgb,var(--contact-tint) 32%,transparent);
 }
-.contact-card:is(:hover,:focus-visible) .contact-arrow{color:var(--contact-highlight)}
+.contact-card:is(:hover,:focus-visible) @media(prefers-reduced-motion:reduce){
+  .contact-card:is(:hover,:focus-visible){transform:none}
+}
+.contact-arrow{color:var(--contact-highlight)}
 .contact-arrow{color:var(--acc)}
 .contact-handle{grid-column:1/-1;color:var(--dim);font-size:.8rem;overflow-wrap:anywhere}
 @media(max-width:760px){

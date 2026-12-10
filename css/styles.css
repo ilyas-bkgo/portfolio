@@ -93,6 +93,8 @@ h1 i{color:var(--acc);font-style:normal}
 noscript style{display:none}
 
 .project{scroll-margin-top:3rem}
+.idms-contribution{margin-top:.8rem}
+.idms-contribution strong{color:var(--acc)}
 .project-media{margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid var(--edge)}
 .project-media h4{color:var(--acc);margin-bottom:.6rem}
 .project-videos,.devcheck-demo{display:grid;gap:1rem}

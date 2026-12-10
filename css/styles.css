@@ -122,3 +122,24 @@ noscript style{display:none}
 @media(max-width:600px){
   .devcheck-pair{grid-template-columns:minmax(0,1fr)}
 }
+
+.home-contact{margin:.35rem 0 .75rem}
+.home-contact .btn span{margin-left:.4rem}
+.contact-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:1.25rem 0 1rem}
+.contact-card{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:.35rem .5rem;
+  padding:1rem;
+  border:1px solid var(--edge);
+  border-radius:6px;
+  background:var(--bar);
+  transition:border-color .2s,background .2s;
+}
+.contact-email{border-color:var(--acc)}
+.contact-card:hover,.contact-card:focus-visible{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--bar))}
+.contact-arrow{color:var(--acc)}
+.contact-handle{grid-column:1/-1;color:var(--dim);font-size:.8rem;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .contact-links{grid-template-columns:minmax(0,1fr)}
+}

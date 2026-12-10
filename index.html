@@ -36,8 +36,71 @@
 
 <section id="work" data-t="Work">
   <div class="grid">
-    <article class="win big"><div class="tt"><span>idms</span><span>~/projects/idms</span></div><div class="bd"><h3>IDMS</h3><p>A document system for a small law firm, built as my final-year project. Lawyers file PDFs in dossiers, search by meaning or keyword, and get answers with verified page citations. It runs fully on a local machine, reads scans with OCR, controls access by role, and speaks French, English and Arabic.</p><div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>Ollama</span><span>Docker</span></div><a class="go" href="https://github.com/ilyas-bkgo/IDMS">open on github</a></div></article>
-    <article class="win"><div class="tt"><span>devcheck</span><span>~/projects</span></div><div class="bd"><h3>devcheck</h3><p>A Go command-line tool that checks a dev environment against a YAML file: tools, paths, variables and services, each with a timeout.</p><div class="tags"><span>Go</span><span>CLI</span></div><a class="go" href="https://github.com/ilyas-bkgo/devcheck">open on github</a></div></article>
+    <article class="win big project" id="idms"><div class="tt"><span>idms</span><span>~/projects/idms</span></div><div class="bd"><h3>IDMS</h3><p>A document system for a small law firm, built as my final-year project. Lawyers file PDFs in dossiers, search by meaning or keyword, and get answers with verified page citations. It runs fully on a local machine, reads scans with OCR, controls access by role, and speaks French, English and Arabic.</p><div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>Ollama</span><span>Docker</span></div><a class="go" href="https://github.com/ilyas-bkgo/IDMS">open on github</a>
+      <div class="project-media">
+        <h4>IDMS overview videos</h4>
+        <div class="project-videos">
+          <figure>
+            <video controls preload="none" width="1800" height="1080" aria-label="Ask a dossier and verify a citation" poster="assets/projects/idms/idms-ui-employee-citation.webp" src="assets/projects/idms/idms-ui-employee-citation.mp4"></video>
+            <figcaption><a class="go" href="assets/projects/idms/idms-ui-employee-citation.mp4">Watch the dossier Q&amp;A and citation demo</a></figcaption>
+          </figure>
+          <figure>
+            <video controls preload="none" width="1800" height="1080" aria-label="Workspace and theme tour" poster="assets/projects/idms/idms-ui-overview.webp" src="assets/projects/idms/idms-ui-overview.mp4"></video>
+            <figcaption><a class="go" href="assets/projects/idms/idms-ui-overview.mp4">Watch the workspace and theme tour</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div></article>
+    <article class="win big project" id="devcheck"><div class="tt"><span>devcheck</span><span>~/projects</span></div><div class="bd"><h3>devcheck</h3><p>A Go command-line tool that checks a dev environment against a YAML file: tools, paths, variables and services, each with a timeout.</p><div class="tags"><span>Go</span><span>CLI</span></div><a class="go" href="https://github.com/ilyas-bkgo/devcheck">open on github</a>
+      <div class="project-media devcheck-demo">
+        <div class="devcheck-walkthroughs">
+          <p class="preview-hint">Scroll each terminal preview sideways or open the full screenshot.</p>
+          <h4>Fix a missing directory</h4>
+          <figure>
+            <div class="terminal-preview" role="group" aria-label="Directory fix terminal output" tabindex="0">
+              <a href="assets/projects/devcheck/devcheck-auto-fix.png" aria-label="Open full-size screenshot of the directory fix">
+                <img src="assets/projects/devcheck/devcheck-auto-fix.png" width="1920" height="1200" loading="lazy" alt="DevCheck prompts to run mkdir -p for the missing reports directory and confirms success">
+              </a>
+            </div>
+            <figcaption>DevCheck detects and creates the missing test reports directory.</figcaption>
+          </figure>
+          <figure>
+            <div class="terminal-preview" role="group" aria-label="Passing rerun terminal output" tabindex="0">
+              <a href="assets/projects/devcheck/devcheck-all-checks-passed.png" aria-label="Open full-size screenshot of the passing rerun">
+                <img src="assets/projects/devcheck/devcheck-all-checks-passed.png" width="1920" height="1200" loading="lazy" alt="DevCheck reports that all checks passed">
+              </a>
+            </div>
+            <figcaption>The rerun finds the directory and all checks pass.</figcaption>
+          </figure>
+          <h4>Preview a missing runtime fix</h4>
+          <figure>
+            <div class="terminal-preview" role="group" aria-label="Missing Ruby check terminal output" tabindex="0">
+              <a href="assets/projects/devcheck/devcheck-ruby-missing.png" aria-label="Open full-size screenshot of the missing Ruby check">
+                <img src="assets/projects/devcheck/devcheck-ruby-missing.png" width="1920" height="1200" loading="lazy" alt="DevCheck finds Git and reports that Ruby is not installed">
+              </a>
+            </div>
+            <figcaption>DevCheck detects that Ruby is missing.</figcaption>
+          </figure>
+          <figure>
+            <div class="terminal-preview" role="group" aria-label="Ruby install preview terminal output" tabindex="0">
+              <a href="assets/projects/devcheck/devcheck-ruby-install-preview.png" aria-label="Open full-size screenshot of the Ruby install preview">
+                <img src="assets/projects/devcheck/devcheck-ruby-install-preview.png" width="1920" height="1200" loading="lazy" alt="The DevCheck fix menu shows a dry-run preview of the Ruby installation command">
+              </a>
+            </div>
+            <figcaption>Dry-run previews <code>sudo dnf install ruby</code> on Fedora.</figcaption>
+          </figure>
+        </div>
+        <aside class="try-it">
+          <h4>Try it</h4>
+          <pre><code id="devcheck-commands">./devcheck -c examples/ruby-toolchain.yaml
+./devcheck -c examples/ruby-toolchain.yaml --fix-dry-run</code></pre>
+          <button class="btn" type="button" id="copy-devcheck" hidden>Copy commands</button>
+          <p id="copy-devcheck-status" role="status"></p>
+          <p>Choose <kbd>a</kbd> in the dry-run menu to preview the listed fix.</p>
+          <a class="go" href="https://github.com/ilyas-bkgo/devcheck#commands-at-a-glance">Commands at a glance</a>
+        </aside>
+      </div>
+    </div></article>
     <article class="win"><div class="tt"><span>expense-splitter-api</span><span>~/projects</span></div><div class="bd"><h3>Expense Splitter</h3><p>Settles group debts with the fewest payments, using a greedy max-heap algorithm.</p><div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span></div><a class="go" href="https://github.com/ilyas-bkgo/expense-splitter-api">open on github</a></div></article>
     <article class="win"><div class="tt"><span>job-tracker</span><span>~/projects</span></div><div class="bd"><h3>Job Tracker</h3><p>A Kanban board for job applications with drag and drop and an analytics dashboard.</p><div class="tags"><span>FastAPI</span><span>React 19</span><span>TypeScript</span></div></div></article>
     <article class="win"><div class="tt"><span>multithreaded-java-server</span><span>~/projects</span></div><div class="bd"><h3>Java Server</h3><p>An HTTP server written from raw sockets, with one thread per client.</p><div class="tags"><span>Java</span><span>Sockets</span></div><a class="go" href="https://github.com/ilyas-bkgo/multithreaded-java-server">open on github</a></div></article>

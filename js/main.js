@@ -93,3 +93,18 @@ function dissolve(){
   setTimeout(function(){boot.remove()},650);
 }
 })();
+
+const copyDevcheck = document.getElementById('copy-devcheck');
+if (copyDevcheck && navigator.clipboard?.writeText) {
+  copyDevcheck.hidden = false;
+  copyDevcheck.addEventListener('click', async () => {
+    const status = document.getElementById('copy-devcheck-status');
+    const commands = document.getElementById('devcheck-commands');
+    try {
+      await navigator.clipboard.writeText(commands.textContent);
+      status.textContent = 'Commands copied.';
+    } catch {
+      status.textContent = 'Select the commands above to copy them manually.';
+    }
+  });
+}

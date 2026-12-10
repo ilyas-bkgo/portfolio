@@ -106,8 +106,10 @@ noscript style{display:none}
 .devcheck-walkthroughs img{display:block;width:100%;height:auto;border:1px solid var(--edge);border-radius:6px}
 .preview-hint{margin-bottom:.7rem;color:var(--dim);font-size:.85rem}
 .try-it{padding:1rem;background:var(--bar);border:1px solid var(--edge);border-radius:6px}
-.try-it pre{padding:.65rem;background:var(--win);border:1px solid var(--edge);border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+.try-it pre{padding:.65rem;background:var(--win);border:1px solid var(--edge);border-radius:4px;white-space:pre;overflow-x:auto;user-select:all}
 .try-it code,.try-it kbd,.try-it button{font-family:var(--f)}
+.try-it pre code{display:grid;gap:.5rem;width:max-content}
+.try-it kbd{display:inline-block;padding:0 .35em;background:var(--acc);color:var(--bar);border-radius:3px;font-weight:800;line-height:1.35}
 .try-it button{cursor:pointer}
 .try-it p:not(:empty){margin:.55rem 0}
 @media(max-width:950px){

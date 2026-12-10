@@ -102,12 +102,9 @@ noscript style{display:none}
 .devcheck-demo{grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start}
 .devcheck-walkthroughs figure + figure{margin-top:1rem}
 .devcheck-walkthroughs figure + h4{margin-top:1.25rem}
-.terminal-preview{overflow:auto;border:1px solid var(--edge);border-radius:6px;background:var(--bar)}
-/* Frame the terminal area of the 1920 × 1200 originals while keeping each full image linked. */
-.terminal-preview a{display:block;position:relative;min-width:42rem;aspect-ratio:1008/620;overflow:hidden}
-.terminal-preview a:focus-visible{outline-offset:-3px;z-index:0}
+.devcheck-walkthroughs figure a{display:block;border-radius:6px}
+.devcheck-walkthroughs img{display:block;width:100%;height:auto;border:1px solid var(--edge);border-radius:6px}
 .preview-hint{margin-bottom:.7rem;color:var(--dim);font-size:.85rem}
-.terminal-preview img{position:absolute;top:0;left:-60.5%;width:190.48%;height:auto;transform:translateY(-14.2%);pointer-events:none}
 .try-it{padding:1rem;background:var(--bar);border:1px solid var(--edge);border-radius:6px}
 .try-it pre{padding:.65rem;background:var(--win);border:1px solid var(--edge);border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
 .try-it code,.try-it kbd,.try-it button{font-family:var(--f)}
